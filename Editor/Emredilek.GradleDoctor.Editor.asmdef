@@ -1,0 +1,8 @@
+{
+  "name": "Emredilek.GradleDoctor.Editor",
+  "rootNamespace": "Emredilek.GradleDoctor",
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": false
+}

@@ -1,0 +1,18 @@
+{
+  "name": "com.emredilek.gradle-doctor",
+  "version": "0.1.0",
+  "displayName": "Unity Gradle Doctor",
+  "unity": "6000.0",
+  "description": "Diagnose Android build errors in Unity logs. Locate duplicate classes in AAR and JAR files and trace conflicting Gradle requests.",
+  "author": {
+    "name": "Emredilek"
+  },
+  "license": "MIT",
+  "keywords": [
+    "android",
+    "unity",
+    "editor",
+    "gradle",
+    "doctor"
+  ]
+}
